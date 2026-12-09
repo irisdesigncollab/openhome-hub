@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenHome · Project hub</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; --bg: #0c0b0a; --card: #161412; --line: #2b2723; --text: #f3eee7; --muted: #a39a8e; --accent: #f5b561; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 1080px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { display: flex; align-items: center; gap: 14px; }
+  header svg { width: 44px; height: 24px; flex: none; }
+  h1 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+  .lede { max-width: 620px; margin: 20px 0 0; color: var(--muted); }
+  section { margin-top: 56px; }
+  h2 { margin: 0; font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .card { display: flex; flex-direction: column; gap: 8px; height: 100%; min-height: 128px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: inherit; text-decoration: none; transition: border-color 0.15s, background-color 0.15s; }
+  .card:hover { border-color: #5a4d3c; background: #1b1815; }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .tag { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .latest { border-color: #5a4d3c; }
+  .latest .tag { color: var(--accent); }
+  h3 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+  .foot { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 12px; font-size: 13px; color: var(--muted); }
+  .foot b { font-weight: 600; color: var(--text); }
+  @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 44 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.615 24C16.7984 24 21.1888 20.4921 22.6833 15.6486V23.9992C22.7288 23.9997 22.7744 24 22.82 24C27.4736 24 31.4882 21.1725 33.3416 17.0896C35.195 21.1725 39.2097 24 43.8631 24C43.8797 24 43.8955 24 43.9121 23.9999C43.9411 23.9997 43.9701 23.9996 44 23.9992V0.000771659C43.9544 0.000257373 43.9087 0 43.8631 0C39.2097 0 35.195 2.82755 33.3416 6.91037C31.4882 2.82755 27.4736 0 22.82 0C22.7744 0 22.7288 0.000256672 22.6833 0.000856672V8.3514C21.1888 3.50794 16.7984 0 11.615 0C5.20019 0 0 5.37257 0 12C0 18.6274 5.20019 24 11.615 24Z"/></svg>
+    <h1>OpenHome · Project hub</h1>
+  </header>
+  <p class="lede">The current version of everything in the OpenHome project, in one place. Each one opens in a new tab. Best viewed in Chrome on a desktop.</p>
+
+  <section aria-labelledby="website">
+    <h2 id="website">Website</h2>
+    <ul class="cards">
+      <li><a class="card latest" href="versions/website-l3/" target="_blank" rel="noopener">
+        <span class="top"><h3>L3.2</h3><span class="tag">Latest</span></span>
+        <span class="foot"><span data-build="l3.2"></span><b>Open ↗</b></span>
+      </a></li>
+      <li><a class="card" href="versions/website/v2-11/11/" target="_blank" rel="noopener">
+        <span class="top"><h3>L2</h3></span>
+        <span class="foot"><span data-build="l2"></span><b>Open ↗</b></span>
+      </a></li>
+      <li><a class="card" href="versions/website/" target="_blank" rel="noopener">
+        <span class="top"><h3>L1</h3></span>
+        <span class="foot"><span data-build="l1"></span><b>Open ↗</b></span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="packaging">
+    <h2 id="packaging">Packaging</h2>
+    <ul class="cards">
+      <li><a class="card latest" href="versions/packaging/" target="_blank" rel="noopener">
+        <span class="top"><h3>Unboxing</h3><span class="tag">Latest</span></span>
+        <span class="foot"><span data-build="packaging"></span><b>Open ↗</b></span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="lightlab">
+    <h2 id="lightlab">Speaker Light Lab</h2>
+    <ul class="cards">
+      <li><a class="card latest" href="versions/lightlab/" target="_blank" rel="noopener">
+        <span class="top"><h3>Light Lab</h3><span class="tag">Latest</span></span>
+        <span class="foot"><span data-build="lightlab"></span><b>Open ↗</b></span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="prototype">
+    <h2 id="prototype">Mobile app prototype</h2>
+    <ul class="cards">
+      <li><a class="card latest" href="versions/prototype/" target="_blank" rel="noopener">
+        <span class="top"><h3>Prototype</h3><span class="tag">Latest</span></span>
+        <span class="foot"><span data-build="prototype"></span><b>Open ↗</b></span>
+      </a></li>
+    </ul>
+  </section>
+</main>
+<script>
+  // The day each version last changed (hub/versions.json, kept by `npm run snapshot`).
+  fetch('versions.json').then((r) => r.json()).then((versions) => {
+    for (const el of document.querySelectorAll('[data-build]')) {
+      const date = versions[el.dataset.build];
+      if (date) el.textContent = `Updated ${new Date(`${date}T00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`;
+    }
+  }).catch(() => {});
+</script>
+</body>
+</html>
