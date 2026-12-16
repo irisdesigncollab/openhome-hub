@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>OpenHome speaker · L3.4</title>
+    <script type="module" crossorigin src="./assets/model-BOL4aEYN.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/surfaces-DKJIT4SC.js">
+    <link rel="stylesheet" crossorigin href="./assets/model-BZRgUdYj.css">
+  </head>
+  <body>
+    <main id="stage">
+      <div class="pin">
+        <canvas id="view" aria-label="The OpenHome speaker, drawn in 3D. Drag to turn it."></canvas>
+        <header class="bar">
+          <span class="brand">OpenHome</span>
+          <span class="tag">Speaker model · L3.4</span>
+        </header>
+        <div class="intro">
+          <h1>The speaker, inside and out.</h1>
+          <p>Drag to turn it. Scroll to take it apart.</p>
+        </div>
+        <svg class="leads" aria-hidden="true"></svg>
+        <ul class="labels" aria-label="Parts"></ul>
+        <div class="tools">
+          <div class="views" role="group" aria-label="View">
+            <button type="button" data-view="quarter" aria-pressed="true">Three-quarter</button>
+            <button type="button" data-view="front" aria-pressed="false">Front</button>
+            <button type="button" data-view="back" aria-pressed="false">Back</button>
+            <button type="button" data-view="rear" aria-pressed="false">Rear angle</button>
+            <button type="button" data-view="top" aria-pressed="false">Top</button>
+          </div>
+          <label class="check"><input type="checkbox" id="cable" checked /> Cable</label>
+          <label class="scrub">Take apart <input type="range" id="scrub" min="0" max="1000" value="0" /></label>
+        </div>
+        <p class="fail" hidden>This view needs WebGL, which is turned off in this browser.</p>
+      </div>
+    </main>
+  </body>
+</html>
